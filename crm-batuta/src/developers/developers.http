@@ -1,0 +1,29 @@
+### list developers
+
+GET http://localhost:3000/developers
+
+### get developer
+GET http://localhost:3000/developers/1
+
+### create developer
+POST  http://localhost:3000/developers
+Content-Type: application/json
+
+{
+    "name": "Jean Andrade",
+    "email": "jean@gmail.com",
+    "dateOfBirth": "2002-02-14"
+
+}
+
+### update developer
+PATCH  http://localhost:3000/developers/1
+Content-Type: application/json
+
+{ 
+
+    "email": "leleh@gmail.com"
+
+}
+### delete developer
+DELETE  http://localhost:3000/developers/1
