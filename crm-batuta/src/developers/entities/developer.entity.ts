@@ -1,11 +1,12 @@
 import { BeforeInsert, Column, Entity, PrimaryColumn } from "typeorm";
 
+//eslint-disable-next-line @typescrip-eslint/no-var-requires
 const { nanoid } = require("nanoid")
 
 @Entity('developers')
 export class Developer {
     @PrimaryColumn()
-    id: string; // dev_09d8as0d98as
+    id: string; 
 
     @Column()
     name: string;

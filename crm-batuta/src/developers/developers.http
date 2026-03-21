@@ -3,27 +3,27 @@
 GET http://localhost:3000/developers
 
 ### get developer
-GET http://localhost:3000/developers/1
+GET http://localhost:3000/developers/dev_S18vof7owio8NNR_YptMv
 
 ### create developer
 POST  http://localhost:3000/developers
 Content-Type: application/json
 
 {
-    "name": "Jean Andrade",
+    "name": "Jean ",
     "email": "jean@gmail.com",
     "dateOfBirth": "2002-02-14"
 
 }
 
 ### update developer
-PATCH  http://localhost:3000/developers/1
+PATCH  http://localhost:3000/developers/dev_7G0HJn7hlfEjqHNCVhymd
 Content-Type: application/json
 
 { 
 
-    "email": "leleh@gmail.com"
+    "email": "teste.teste@gmail.com"
 
 }
 ### delete developer
-DELETE  http://localhost:3000/developers/1
+DELETE  http://localhost:3000/developers/dev_S18vof7owio8NNR_YptMv
